@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Иорданская лестница Зимнего дворца">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1622"/><stop offset="1" stop-color="#8a2a35"/></linearGradient>
+    <linearGradient id="stairs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8ea"/><stop offset="1" stop-color="#e3d6bd"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <!-- окна -->
+  <g fill="#fbe7c6" stroke="#e6c76a" stroke-width="6">
+    <path d="M100 60 v160 a80 80 0 0 1 160 0 v-160z"/>
+    <path d="M540 60 v160 a80 80 0 0 1 160 0 v-160z"/>
+  </g>
+  <g stroke="#c9a227" stroke-width="4" opacity=".8" fill="none">
+    <path d="M180 60 v220 M100 180 h160"/><path d="M620 60 v220 M540 180 h160"/>
+  </g>
+  <!-- ниша со статуей -->
+  <path d="M320 40 v210 a80 80 0 0 1 160 0 v-210z" fill="#3d0f18" stroke="#e6c76a" stroke-width="7"/>
+  <g fill="#e6c76a">
+    <circle cx="400" cy="170" r="14"/>
+    <path d="M386 186 h28 l12 120 h-52z"/>
+    <path d="M386 200 l-34 44 8 8 30 -34z"/><path d="M414 200 l34 44 -8 8 -30 -34z"/>
+  </g>
+  <!-- пол -->
+  <rect y="470" width="800" height="130" fill="#e9dfc9"/>
+  <!-- боковые марши -->
+  <path d="M0 520 h300 l-20 -40 h-280z" fill="#d9cfbb"/>
+  <path d="M800 520 h-300 l20 -40 h280z" fill="#d9cfbb"/>
+  <!-- центральный марш -->
+  <path d="M296 470 L330 280 h140 l34 190z" fill="url(#stairs)"/>
+  <path d="M356 470 L374 280 h52 l18 190z" fill="#a3282f"/>
+  <g stroke="#c9b482" stroke-width="3"><path d="M310 430 h180"/><path d="M318 390 h164"/><path d="M324 350 h152"/><path d="M328 316 h144"/></g>
+  <!-- золочёные перила -->
+  <g stroke="#e6c76a" stroke-width="7" fill="none" stroke-linecap="round"><path d="M296 470 L330 280"/><path d="M504 470 L470 280"/></g>
+  <g stroke="#e6c76a" stroke-width="3">
+    <path d="M301 443 v-30"/><path d="M306 416 v-30"/><path d="M311 389 v-30"/><path d="M315 362 v-30"/><path d="M320 335 v-30"/><path d="M325 308 v-30"/>
+    <path d="M499 443 v-30"/><path d="M494 416 v-30"/><path d="M489 389 v-30"/><path d="M485 362 v-30"/><path d="M480 335 v-30"/><path d="M475 308 v-30"/>
+  </g>
+  <!-- балясины боковых маршей -->
+  <g stroke="#e6c76a" stroke-width="4" fill="none" stroke-linecap="round"><path d="M0 500 h300"/><path d="M800 500 h-300"/></g>
+</svg>

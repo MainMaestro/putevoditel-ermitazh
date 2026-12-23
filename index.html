@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Государственный Эрмитаж — интерактивный путеводитель</title>
+  <meta name="description" content="Интерактивный мультимедийный путеводитель по Государственному Эрмитажу: карта-схема маршрута, аудиогид, викторина и сохранение прогресса.">
+  <meta name="theme-color" content="#0f3d3e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Перейти к содержимому</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#0f3d3e"/>
+          <path d="M9 30h22M11 30V15h18v15M14 15v15M20 15v15M26 15v15M9 11h22l-3-4H12z" fill="none" stroke="#e6c76a" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__text">Эрмитаж<small>интерактивный путеводитель</small></span>
+      </a>
+      <button class="topbar__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#/" data-nav="home">Главная</a>
+        <a href="#/map" data-nav="map">Карта</a>
+        <a href="#/stops" data-nav="stops">Остановки</a>
+        <a href="#/quiz" data-nav="quiz">Викторина</a>
+        <a href="#/info" data-nav="info">Инфо</a>
+      </nav>
+      <div class="progress" id="progress" title="Изучено остановок">
+        <div class="progress__ring" id="progress-ring"></div>
+        <span id="progress-label">0 / 10</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p><strong>Учебный проект.</strong> Интерактивный мультимедийный путеводитель по Государственному Эрмитажу. Иллюстрации схематичны; часы работы, билеты и правила посещения уточняйте на <a href="https://www.hermitagemuseum.org" target="_blank" rel="noopener">официальном сайте музея</a>.</p>
+      <p class="footer__tech">HTML5 · CSS3 · JavaScript · SVG · HTML5 Audio · Web Speech API · localStorage</p>
+    </div>
+  </footer>
+
+  <div class="player" id="player" hidden aria-label="Аудиогид">
+    <div class="player__info">
+      <strong id="player-title"></strong>
+      <span id="player-sub"></span>
+    </div>
+    <div class="player__controls">
+      <button class="btn btn--icon" data-action="audio-toggle" id="player-toggle" aria-label="Пауза">❚❚</button>
+      <button class="btn btn--icon" data-action="audio-stop" aria-label="Остановить">■</button>
+      <label class="player__rate">Темп
+        <select id="player-rate">
+          <option value="0.8">0.8×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.2">1.2×</option>
+          <option value="1.5">1.5×</option>
+        </select>
+      </label>
+    </div>
+    <div class="player__bar"><div class="player__fill" id="player-fill"></div></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
