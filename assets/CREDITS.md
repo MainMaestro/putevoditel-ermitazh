@@ -5,7 +5,7 @@
 
 - `assets/hero.jpg` — File:Winter Palace Panorama 3.jpg; автор: Florstein (Telegram:WikiPhoto.Space); лицензия: CC BY-SA 4.0; источник: https://commons.wikimedia.org/wiki/File:Winter_Palace_Panorama_3.jpg
 - `assets/01-column.jpg` — File:Alexander column.jpg; автор: Anders98en; лицензия: CC BY-SA 4.0; источник: https://commons.wikimedia.org/wiki/File:Alexander_column.jpg
-- `assets/02-jordan.jpg` — File:Johrdan staircase.jpg; автор: Konstantin Ukhtomsky; лицензия: Public domain; источник: https://commons.wikimedia.org/wiki/File:Johrdan_staircase.jpg
+- `assets/02-jordan.jpg` — File:Jordan Staircase 9.JPG; лицензия: CC BY-SA 3.0; источник: https://commons.wikimedia.org/wiki/File:Jordan_Staircase_9.JPG
 - `assets/03-peacock.jpg` — File:Peacock Clock.jpg; автор: Antonio Zugaldia; лицензия: CC BY 2.0; источник: https://commons.wikimedia.org/wiki/File:Peacock_Clock.jpg
 - `assets/04-leonardo.jpg` — File:Leonardo da Vinci Benois Madonna.jpg; автор: Leonardo da Vinci; лицензия: Public domain; источник: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_Benois_Madonna.jpg
 - `assets/05-malachite.jpg` — File:MalachiteRoom.jpg; автор: Konstantin Ukhtomsky; лицензия: Public domain; источник: https://commons.wikimedia.org/wiki/File:MalachiteRoom.jpg
